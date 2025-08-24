@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Calculator Pro - Professional Calculator App</title>
+  <meta name="description" content="A professional calculator application built with Angular 17 and Material Design. Perform calculations, track history, and manage your profile with ease.">
+  <meta name="keywords" content="calculator, angular, material design, mathematics, calculations, history, professional">
+  <meta name="author" content="Calculator Pro Team">
+  
+  <!-- Viewport and mobile optimization -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+  <meta name="theme-color" content="#3f51b5">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Calculator Pro">
+  
+  <!-- Open Graph meta tags for social sharing -->
+  <meta property="og:title" content="Calculator Pro - Professional Calculator App">
+  <meta property="og:description" content="A professional calculator application with history tracking and user profiles.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="/assets/images/calculator-og.png">
+  <meta property="og:url" content="https://calculator-pro.app">
+  
+  <!-- Twitter Card meta tags -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Calculator Pro - Professional Calculator App">
+  <meta name="twitter:description" content="A professional calculator application with history tracking and user profiles.">
+  <meta name="twitter:image" content="/assets/images/calculator-twitter.png">
+  
+  <!-- Base URL -->
+  <base href="/">
+  
+  <!-- Favicon and app icons -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/manifest.json">
+  
+  <!-- Preconnect to external domains for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <!-- Google Fonts - Inter and Roboto Mono -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+  
+  <!-- Material Icons -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  
+  <!-- Preload critical resources -->
+  <link rel="preload" as="font" href="https://fonts.gstatic.com/s/inter/v13/UcCO3FwrK3iLTeHuS_fvQtMwCp50KnMw2boKoduKmMEVuLyfAZ9hiJ-Ek-_EeA.woff2" type="font/woff2" crossorigin>
+  
+  <!-- Security headers -->
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="DENY">
+  <meta http-equiv="X-XSS-Protection" content="1; mode=block">
+  <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+  
+  <!-- DNS prefetch for API domains (update with your actual API domain) -->
+  <link rel="dns-prefetch" href="//localhost:7000">
+</head>
+<body>
+  <!-- Skip to main content link for accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  
+  <!-- Application root -->
+  <app-root>
+    <!-- Loading fallback -->
+    <div style="
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      font-family: 'Inter', sans-serif;
+      z-index: 9999;
+    ">
+      <div style="
+        width: 50px;
+        height: 50px;
+        border: 3px solid rgba(255,255,255,0.3);
+        border-top-color: white;
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+        margin-bottom: 20px;
+      "></div>
+      <h1 style="margin: 0; font-size: 24px; font-weight: 600;">Calculator Pro</h1>
+      <p style="margin: 8px 0 0 0; opacity: 0.8; font-size: 14px;">Loading your calculator...</p>
+      <style>
+        @keyframes spin {
+          to { transform: rotate(360deg); }
+        }
+      </style>
+    </div>
+  </app-root>
+  
+  <!-- Performance monitoring (optional - can be removed in production) -->
+  <script>
+    // Simple performance timing
+    window.addEventListener('load', () => {
+      if ('performance' in window) {
+        const perfData = performance.timing;
+        const pageLoadTime = perfData.loadEventEnd - perfData.navigationStart;
+        console.log('Page Load Time:', pageLoadTime, 'ms');
+      }
+    });
+  </script>
+</body>
+</html>
